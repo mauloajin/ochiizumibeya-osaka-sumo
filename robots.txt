@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mauloajin.github.io/ochiizumibeya-osaka-sumo/sitemap.xml
